@@ -1,6 +1,8 @@
 # Hi, I'm Vishabh Khajuria 👋
 
-I build practical solutions at the intersection of **EdTech, AI, automation, and software development**.
+I’m an **AI Implementation and EdTech-focused builder** with hands-on experience in **Python, AI applications, computer vision, IoT, automation, and student-focused software projects**.
+
+I build practical systems — not just tutorials — especially in areas where **education, software, and real-world usability** meet. My work includes AI quiz generation, attendance systems, review analysis, computer vision, Arduino/IoT projects, and interactive learning tools.
 
 My background combines **technical implementation + education delivery + real-world problem solving**. I’ve worked on AI-powered apps, EdTech tools, computer vision projects, Arduino/IoT systems, and student-focused learning solutions. I’m especially interested in building products and systems that make learning, training, and operations smarter and more scalable.
 
