@@ -74,7 +74,7 @@ I’m currently open to:
 If you're working on EdTech, AI tools, automation systems, or software that solves real problems, I’d be glad to connect and collaborate.
 
 - GitHub: https://github.com/vishabhkhajuria
-- LinkedIn: [Add your LinkedIn link here]
+- LinkedIn: www.linkedin.com/in/vishabh
 
 ---
 ⭐ I’m building consistently and improving project quality over time. This profile is a practical showcase of what I’m learning, building, and solving.
